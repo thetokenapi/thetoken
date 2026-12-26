@@ -5,7 +5,6 @@ This file is part of TOKEN, a fork of New API
 (https://github.com/QuantumNous/new-api), licensed under the GNU Affero
 General Public License v3.0 or later. See LICENSE.
 */
-import { Link } from '@tanstack/react-router'
 import { Fragment } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -54,8 +53,8 @@ export function TokenSiteLinks(props: { className?: string }) {
   const docsUrl = (status?.docs_link as string | undefined)?.trim() ?? ''
 
   const items = [
-    { key: 'terms', label: t('Terms'), to: TOKEN_BRAND.termsPath },
-    { key: 'privacy', label: t('Privacy'), to: TOKEN_BRAND.privacyPath },
+    { key: 'terms', label: t('Terms'), href: TOKEN_BRAND.termsUrl },
+    { key: 'privacy', label: t('Privacy'), href: TOKEN_BRAND.privacyUrl },
     { key: 'status', label: t('Status'), href: TOKEN_BRAND.statusUrl },
     { key: 'docs', label: t('Docs'), href: docsUrl },
     {
@@ -63,7 +62,7 @@ export function TokenSiteLinks(props: { className?: string }) {
       label: t('Source code'),
       href: TOKEN_BRAND.sourceRepoUrl,
     },
-  ].filter((item) => item.to || item.href)
+  ].filter((item) => item.href)
 
   return (
     <nav
@@ -76,20 +75,14 @@ export function TokenSiteLinks(props: { className?: string }) {
       {items.map((item, index) => (
         <Fragment key={item.key}>
           {index > 0 && <span aria-hidden='true'>·</span>}
-          {item.to ? (
-            <Link to={item.to} className={linkClassName}>
-              {item.label}
-            </Link>
-          ) : (
-            <a
-              href={item.href}
-              target='_blank'
-              rel='noopener noreferrer'
-              className={linkClassName}
-            >
-              {item.label}
-            </a>
-          )}
+          <a
+            href={item.href}
+            target='_blank'
+            rel='noopener noreferrer'
+            className={linkClassName}
+          >
+            {item.label}
+          </a>
         </Fragment>
       ))}
     </nav>

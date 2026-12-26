@@ -15,8 +15,9 @@ export const TOKEN_BRAND = {
   sourceRepoUrl: 'https://github.com/thetokenapi/thetoken',
   upstreamRepoUrl: 'https://github.com/QuantumNous/new-api',
   statusUrl: 'https://status.thetoken.dev',
-  termsPath: '/user-agreement',
-  privacyPath: '/privacy-policy',
+  // Published from legal/*.md on the website; the console holds no copy.
+  termsUrl: 'https://thetoken.dev/legal/terms/',
+  privacyUrl: 'https://thetoken.dev/legal/privacy/',
   // Chat model shown in code samples while the user's models load, or when
   // their list includes it.
   sampleChatModel: 'deepseek/deepseek-v4.1-flash',

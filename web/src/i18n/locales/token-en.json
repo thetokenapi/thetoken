@@ -37,7 +37,7 @@
   "AI Application Infrastructure Foundation": "Frontier and open models, one API",
   "Unified API Gateway for": "One OpenAI-compatible API for",
   "Vast Range of AI Models": "frontier and open models",
-  "Access a vast selection of models via a standard, unified API protocol. Power AI applications, manage digital assets, and connect the Future.": "Call DeepSeek, Kimi, GLM, gpt-oss, Gemma, Llama and more with one API key. Each request goes to the provider ranked first for that model and fails over to a backup when there is one. Every price is shown before you call.",
+  "Access a vast selection of models via a standard, unified API protocol. Power AI applications, manage digital assets, and connect the Future.": "Call DeepSeek, Kimi, GLM, gpt-oss and more with one API key. Each request goes to the provider ranked first for that model and fails over to a backup when there is one. Every price is shown before you call.",
   "Supports one-click configuration and perfectly adapts to NewAPI multi-protocol configuration.": "Step-by-step setup for these tools; any app that accepts an OpenAI-compatible base URL and an API key works too.",
   "Core Features": "Why TOKEN",
   "Built for developers,": "Clear prices, real failover,",

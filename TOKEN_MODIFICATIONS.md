@@ -1,7 +1,7 @@
 # TOKEN modifications
 
 Files added (A), modified (M) or deleted (D) by TOKEN relative to New API tag
-`v1.0.0-rc.42`, with the date of the latest change, as of release `v1.0.0-806c216cd894`.
+`v1.0.0-rc.42`, with the date of the latest change, as of release `v1.0.0-56f6a4c0ae2a`.
 Files not listed are New API's, unchanged.
 
 | Status | File | Last changed |
@@ -158,11 +158,11 @@ Files not listed are New API's, unchanged.
 | M | `web/public/favicon.ico` | 2026-10-09 |
 | M | `web/public/logo.png` | 2026-10-09 |
 | A | `web/public/manifest.webmanifest` | 2026-10-09 |
-| A | `web/src/components/layout/components/__tests__/token-attribution.test.tsx` | 2026-12-25 |
+| A | `web/src/components/layout/components/__tests__/token-attribution.test.tsx` | 2026-12-26 |
 | M | `web/src/components/layout/components/authenticated-layout.tsx` | 2026-10-24 |
 | M | `web/src/components/layout/components/footer.tsx` | 2026-10-24 |
 | M | `web/src/components/layout/components/system-brand.tsx` | 2026-10-23 |
-| A | `web/src/components/layout/components/token-attribution.tsx` | 2026-12-25 |
+| A | `web/src/components/layout/components/token-attribution.tsx` | 2026-12-26 |
 | A | `web/src/components/layout/components/token-console-footer.tsx` | 2026-10-24 |
 | M | `web/src/features/about/index.tsx` | 2026-10-09 |
 | A | `web/src/features/auth/lib/__tests__/token-sign-up-sign-in.test.ts` | 2026-10-25 |
@@ -244,7 +244,7 @@ Files not listed are New API's, unchanged.
 | M | `web/src/i18n/locales/fr.json` | 2026-10-25 |
 | M | `web/src/i18n/locales/ja.json` | 2026-10-25 |
 | M | `web/src/i18n/locales/ru.json` | 2026-10-25 |
-| A | `web/src/i18n/locales/token-en.json` | 2026-10-24 |
+| A | `web/src/i18n/locales/token-en.json` | 2026-12-26 |
 | M | `web/src/i18n/locales/vi.json` | 2026-10-25 |
 | M | `web/src/i18n/locales/zh-TW.json` | 2026-10-25 |
 | M | `web/src/i18n/locales/zh.json` | 2026-10-25 |
@@ -254,7 +254,7 @@ Files not listed are New API's, unchanged.
 | M | `web/src/lib/constants.ts` | 2026-10-09 |
 | M | `web/src/lib/http-client.ts` | 2026-10-09 |
 | M | `web/src/lib/server-error-message.ts` | 2026-10-09 |
-| A | `web/src/lib/token-brand.ts` | 2026-12-25 |
+| A | `web/src/lib/token-brand.ts` | 2026-12-26 |
 | A | `web/src/lib/token-mfa.ts` | 2026-10-09 |
 | M | `web/src/styles/index.css` | 2026-10-09 |
 | A | `web/src/styles/token-brand.css` | 2026-10-09 |

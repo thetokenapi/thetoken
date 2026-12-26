@@ -76,11 +76,11 @@ it('links Terms, Privacy, Status and the TOKEN source and hides unset Docs', asy
 
   expect(within(nav).getByRole('link', { name: 'Terms' })).toHaveAttribute(
     'href',
-    '/user-agreement'
+    'https://thetoken.dev/legal/terms/'
   )
   expect(within(nav).getByRole('link', { name: 'Privacy' })).toHaveAttribute(
     'href',
-    '/privacy-policy'
+    'https://thetoken.dev/legal/privacy/'
   )
   expect(
     within(nav).getByRole('link', { name: 'Source code' })
@@ -108,7 +108,5 @@ it('shows the Docs link when the docs link setting is configured', async () => {
 it('shows the operator copyright in the console footer', async () => {
   await renderConsoleFooter({})
 
-  expect(
-    screen.getByText(`© ${new Date().getFullYear()} TOKEN`)
-  ).toBeVisible()
+  expect(screen.getByText(`© ${new Date().getFullYear()} TOKEN`)).toBeVisible()
 })

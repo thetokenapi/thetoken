@@ -8,6 +8,8 @@ General Public License v3.0 or later. See LICENSE.
 import { render, screen } from '@testing-library/react'
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 
+import tokenEn from '@/i18n/locales/token-en.json'
+
 import { HeroTerminalDemo } from '../components/hero-terminal-demo'
 import { Features } from '../components/sections/features'
 import { Hero } from '../components/sections/hero'
@@ -70,6 +72,7 @@ it('names only model families TOKEN sells', () => {
   for (const unsold of ['Claude', 'Gemini', 'Qwen', 'Gemma', 'Llama']) {
     expect(screen.queryByText(unsold)).not.toBeInTheDocument()
   }
+  expect(Object.values(tokenEn).join('\n')).not.toMatch(/Gemma|Llama/)
 })
 
 it('lists only tools that have a TOKEN guide, each linking to it', () => {
