@@ -1,15 +1,15 @@
 # TOKEN modifications
 
 Files added (A), modified (M) or deleted (D) by TOKEN relative to New API tag
-`v1.0.0-rc.42`, with the date of the latest change, as of release `v1.0.0-1d9613d36aa6`.
+`v1.0.0-rc.42`, with the date of the latest change, as of release `v1.0.0-806c216cd894`.
 Files not listed are New API's, unchanged.
 
 | Status | File | Last changed |
 |---|---|---|
 | A | `.env.token.example` | 2026-10-24 |
 | A | `.githooks/pre-commit` | 2026-10-09 |
-| M | `AGENTS.md` | 2026-10-26 |
-| M | `Dockerfile` | 2026-10-20 |
+| M | `AGENTS.md` | 2026-12-25 |
+| M | `Dockerfile` | 2026-12-25 |
 | A | `common/token_api_key.go` | 2026-10-26 |
 | A | `common/token_brand.go` | 2026-10-09 |
 | A | `common/token_deploy.go` | 2026-10-25 |
@@ -18,7 +18,7 @@ Files not listed are New API's, unchanged.
 | M | `common/verification.go` | 2026-10-30 |
 | M | `controller/misc.go` | 2026-10-30 |
 | M | `controller/passkey.go` | 2026-10-09 |
-| M | `controller/relay.go` | 2026-10-24 |
+| M | `controller/relay.go` | 2026-12-25 |
 | M | `controller/responses_websocket_test.go` | 2026-10-25 |
 | M | `controller/setup.go` | 2026-10-21 |
 | M | `controller/token.go` | 2026-10-26 |
@@ -54,9 +54,9 @@ Files not listed are New API's, unchanged.
 | M | `controller/user.go` | 2026-10-30 |
 | A | `docker-compose.token.yml` | 2026-10-25 |
 | A | `docs/UPSTREAM_README.md` | 2026-10-09 |
-| M | `go.mod` | 2026-10-30 |
-| M | `go.sum` | 2026-10-30 |
-| M | `main.go` | 2026-10-25 |
+| M | `go.mod` | 2026-12-26 |
+| M | `go.sum` | 2026-12-26 |
+| M | `main.go` | 2026-12-25 |
 | M | `middleware/access_token_routes.go` | 2026-10-25 |
 | M | `middleware/audit.go` | 2026-10-09 |
 | M | `middleware/auth.go` | 2026-10-10 |
@@ -76,7 +76,7 @@ Files not listed are New API's, unchanged.
 | A | `middleware/token_signup_limit_test.go` | 2026-10-22 |
 | M | `middleware/turnstile-check.go` | 2026-10-25 |
 | M | `model/log.go` | 2026-10-24 |
-| M | `model/main.go` | 2026-10-30 |
+| M | `model/main.go` | 2026-12-25 |
 | M | `model/token.go` | 2026-10-09 |
 | A | `model/token_alerts.go` | 2026-10-25 |
 | A | `model/token_alerts_test.go` | 2026-10-25 |
@@ -88,7 +88,7 @@ Files not listed are New API's, unchanged.
 | M | `model/token_migration_test.go` | 2026-10-09 |
 | A | `model/token_payment_reversal.go` | 2026-10-17 |
 | A | `model/token_perf_histogram.go` | 2026-10-24 |
-| A | `model/token_perf_histogram_test.go` | 2026-10-24 |
+| A | `model/token_perf_histogram_test.go` | 2026-12-25 |
 | A | `model/token_restore_drill.go` | 2026-10-25 |
 | A | `model/token_retention.go` | 2026-10-22 |
 | A | `model/token_retention_test.go` | 2026-10-22 |
@@ -103,12 +103,12 @@ Files not listed are New API's, unchanged.
 | M | `pkg/perf_metrics/metrics.go` | 2026-10-24 |
 | A | `pkg/perf_metrics/token_flush.go` | 2026-10-24 |
 | A | `pkg/perf_metrics/token_flush_test.go` | 2026-10-24 |
-| M | `relay/channel/api_request.go` | 2026-10-24 |
-| M | `relay/channel/api_request_redirect_test.go` | 2026-10-24 |
+| M | `relay/channel/api_request.go` | 2026-12-25 |
+| M | `relay/channel/api_request_redirect_test.go` | 2026-12-25 |
 | M | `relay/channel/openai/helper.go` | 2026-10-24 |
 | M | `relay/channel/openai/relay-openai.go` | 2026-10-10 |
 | A | `relay/channel/openai/token_stream_forward_test.go` | 2026-10-24 |
-| A | `relay/channel/token_stream_headers.go` | 2026-10-24 |
+| A | `relay/channel/token_stream_headers.go` | 2026-12-25 |
 | M | `relay/request_billing.go` | 2026-10-25 |
 | A | `relay/token_output_reservation.go` | 2026-10-25 |
 | A | `relay/token_output_reservation_test.go` | 2026-10-25 |
@@ -145,9 +145,9 @@ Files not listed are New API's, unchanged.
 | A | `setting/operation_setting/token_security.go` | 2026-10-25 |
 | A | `tokenops/metrics/metrics.go` | 2026-10-09 |
 | A | `tokenops/metrics/metrics_test.go` | 2026-10-09 |
-| M | `web/bun.lock` | 2026-10-24 |
+| M | `web/bun.lock` | 2026-12-26 |
 | M | `web/index.html` | 2026-10-09 |
-| M | `web/package.json` | 2026-10-24 |
+| M | `web/package.json` | 2026-12-26 |
 | A | `web/public/brand/apple-touch-icon.png` | 2026-10-09 |
 | A | `web/public/brand/icon-192.png` | 2026-10-09 |
 | A | `web/public/brand/icon-512.png` | 2026-10-09 |
@@ -158,11 +158,11 @@ Files not listed are New API's, unchanged.
 | M | `web/public/favicon.ico` | 2026-10-09 |
 | M | `web/public/logo.png` | 2026-10-09 |
 | A | `web/public/manifest.webmanifest` | 2026-10-09 |
-| A | `web/src/components/layout/components/__tests__/token-attribution.test.tsx` | 2026-10-24 |
+| A | `web/src/components/layout/components/__tests__/token-attribution.test.tsx` | 2026-12-25 |
 | M | `web/src/components/layout/components/authenticated-layout.tsx` | 2026-10-24 |
 | M | `web/src/components/layout/components/footer.tsx` | 2026-10-24 |
 | M | `web/src/components/layout/components/system-brand.tsx` | 2026-10-23 |
-| A | `web/src/components/layout/components/token-attribution.tsx` | 2026-10-24 |
+| A | `web/src/components/layout/components/token-attribution.tsx` | 2026-12-25 |
 | A | `web/src/components/layout/components/token-console-footer.tsx` | 2026-10-24 |
 | M | `web/src/features/about/index.tsx` | 2026-10-09 |
 | A | `web/src/features/auth/lib/__tests__/token-sign-up-sign-in.test.ts` | 2026-10-25 |
@@ -174,9 +174,9 @@ Files not listed are New API's, unchanged.
 | M | `web/src/features/chat/lib/send-to-fluent.ts` | 2026-10-26 |
 | A | `web/src/features/dashboard/components/overview/__tests__/request-preview.test.tsx` | 2026-10-21 |
 | M | `web/src/features/dashboard/components/overview/overview-dashboard.tsx` | 2026-10-26 |
-| A | `web/src/features/home/__tests__/token-home.test.tsx` | 2026-10-24 |
+| A | `web/src/features/home/__tests__/token-home.test.tsx` | 2026-12-26 |
 | M | `web/src/features/home/components/hero-terminal-demo.tsx` | 2026-10-24 |
-| M | `web/src/features/home/components/sections/features.tsx` | 2026-10-23 |
+| M | `web/src/features/home/components/sections/features.tsx` | 2026-12-26 |
 | M | `web/src/features/home/components/sections/hero.tsx` | 2026-10-24 |
 | M | `web/src/features/home/components/sections/stats.tsx` | 2026-10-24 |
 | M | `web/src/features/keys/api.ts` | 2026-10-09 |
@@ -254,7 +254,7 @@ Files not listed are New API's, unchanged.
 | M | `web/src/lib/constants.ts` | 2026-10-09 |
 | M | `web/src/lib/http-client.ts` | 2026-10-09 |
 | M | `web/src/lib/server-error-message.ts` | 2026-10-09 |
-| A | `web/src/lib/token-brand.ts` | 2026-10-24 |
+| A | `web/src/lib/token-brand.ts` | 2026-12-25 |
 | A | `web/src/lib/token-mfa.ts` | 2026-10-09 |
 | M | `web/src/styles/index.css` | 2026-10-09 |
 | A | `web/src/styles/token-brand.css` | 2026-10-09 |

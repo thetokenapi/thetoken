@@ -64,10 +64,10 @@ it('shows no Claude tab in the code demo', () => {
 it('names only model families TOKEN sells', () => {
   render(<Features />)
 
-  for (const family of ['DeepSeek', 'Kimi', 'GLM', 'gpt-oss', 'Gemma']) {
+  for (const family of ['DeepSeek', 'Kimi', 'GLM', 'gpt-oss']) {
     expect(screen.getByText(family)).toBeVisible()
   }
-  for (const unsold of ['Claude', 'Gemini', 'Qwen']) {
+  for (const unsold of ['Claude', 'Gemini', 'Qwen', 'Gemma', 'Llama']) {
     expect(screen.queryByText(unsold)).not.toBeInTheDocument()
   }
 })

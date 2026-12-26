@@ -12,7 +12,7 @@ General Public License v3.0 or later. See LICENSE.
  * is hosted by Better Stack.
  */
 export const TOKEN_BRAND = {
-  sourceRepoUrl: 'https://github.com/zeroais/thetoken',
+  sourceRepoUrl: 'https://github.com/thetokenapi/thetoken',
   upstreamRepoUrl: 'https://github.com/QuantumNous/new-api',
   statusUrl: 'https://status.thetoken.dev',
   termsPath: '/user-agreement',
@@ -26,8 +26,8 @@ export const TOKEN_BRAND = {
   redemptionCodes: false,
   // New API keys use this routing group unless the person picks another.
   defaultKeyGroup: 'default',
-  // Operator named in the footer copyright (legal pages: same entity).
-  operator: 'ZEROAI Establishment',
+  // Name in the footer copyright (the legal pages name the operating company).
+  copyrightName: 'TOKEN',
   // Tools the home page lists: only those with a TOKEN guide, linked to it
   // (paths under the docs link, site/src/content/docs/docs/).
   documentedTools: [

@@ -84,7 +84,7 @@ it('links Terms, Privacy, Status and the TOKEN source and hides unset Docs', asy
   )
   expect(
     within(nav).getByRole('link', { name: 'Source code' })
-  ).toHaveAttribute('href', 'https://github.com/zeroais/thetoken')
+  ).toHaveAttribute('href', 'https://github.com/thetokenapi/thetoken')
   expect(within(nav).getByRole('link', { name: 'Status' })).toHaveAttribute(
     'href',
     'https://status.thetoken.dev'
@@ -109,6 +109,6 @@ it('shows the operator copyright in the console footer', async () => {
   await renderConsoleFooter({})
 
   expect(
-    screen.getByText(`© ${new Date().getFullYear()} ZEROAI Establishment`)
+    screen.getByText(`© ${new Date().getFullYear()} TOKEN`)
   ).toBeVisible()
 })

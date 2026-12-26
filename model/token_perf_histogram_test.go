@@ -32,7 +32,10 @@ func TestTokenPublicMetricsPerCatalogModel(t *testing.T) {
 		tokenPerfHot.Lock()
 		clear(tokenPerfHot.buckets)
 		tokenPerfHot.Unlock()
-		now := time.Date(2026, 10, 24, 10, 30, 0, 0, time.UTC)
+		// Yesterday at 10:30: the flush drops rows past the retention by the
+		// real clock, so fixed dates would expire.
+		now := time.Now().UTC().Truncate(24 * time.Hour).Add(-24*time.Hour + 10*time.Hour + 30*time.Minute)
+		dateBefore := func(daysAgo int) string { return now.AddDate(0, 0, -daysAgo).Format(time.DateOnly) }
 		recent := now.Truncate(time.Hour).Add(-2 * time.Hour).Unix() // inside 24 h
 		older := now.Truncate(time.Hour).Add(-72 * time.Hour).Unix() // inside 30 days only
 
@@ -66,7 +69,7 @@ func TestTokenPublicMetricsPerCatalogModel(t *testing.T) {
 
 		got, err := TokenBuildPublicMetrics(now, ids, names)
 		require.NoError(t, err)
-		assert.Equal(t, "2026-10-24T10:00:00Z", got.AsOf)
+		assert.Equal(t, dateBefore(0)+"T10:00:00Z", got.AsOf)
 		require.Len(t, got.Models, 1)
 		m := got.Models[0]
 		day := m.Windows["24h"]
@@ -86,13 +89,13 @@ func TestTokenPublicMetricsPerCatalogModel(t *testing.T) {
 		assert.InDelta(t, 0.94, *month.SuccessRate, 1e-9)
 
 		require.Len(t, m.Daily, 30)
-		assert.Equal(t, "2026-10-24", m.Daily[29].Date)
+		assert.Equal(t, dateBefore(0), m.Daily[29].Date)
 		byDate := map[string]TokenPublicDay{}
 		for _, d := range m.Daily {
 			byDate[d.Date] = d
 		}
-		assert.EqualValues(t, 100, byDate["2026-10-24"].Requests)
-		assert.EqualValues(t, 100, byDate["2026-10-21"].Requests)
-		assert.Nil(t, byDate["2026-10-01"].SuccessRate, "no traffic is no figure, not 0%")
+		assert.EqualValues(t, 100, byDate[dateBefore(0)].Requests)
+		assert.EqualValues(t, 100, byDate[dateBefore(3)].Requests)
+		assert.Nil(t, byDate[dateBefore(23)].SuccessRate, "no traffic is no figure, not 0%")
 	})
 }

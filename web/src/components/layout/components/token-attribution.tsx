@@ -38,11 +38,11 @@ export function NewApiCredit(props: { className?: string }) {
   )
 }
 
-/** The operator's copyright line: "© <year> ZEROAI Establishment". */
+/** TOKEN's copyright line: "© <year> TOKEN". */
 export function OperatorCopyright(props: { className?: string }) {
   return (
     <p className={cn('text-muted-foreground text-sm', props.className)}>
-      &copy; {new Date().getFullYear()} {TOKEN_BRAND.operator}
+      &copy; {new Date().getFullYear()} {TOKEN_BRAND.copyrightName}
     </p>
   )
 }

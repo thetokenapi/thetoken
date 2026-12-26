@@ -60,7 +60,7 @@ notices must remain available with desktop installers and installed apps.
 ==== Modifications by TOKEN ====
 
 This is a modified version of new-api, based on new-api tag v1.0.0-rc.42
-(released 2026-10-08), changed by ZEROAI Establishment for the TOKEN service
+(released 2026-10-08), changed by TOKEN
 (https://thetoken.dev). The modifications are licensed under the GNU Affero
 General Public License v3.0, like the rest of the project.
 
@@ -74,5 +74,4 @@ in the TOKEN console footer and About page.
 Pursuant to Section 7(e) of the GNU Affero General Public License version 3,
 this license does not grant any rights under trademark law for use of the
 name "TOKEN", the TOKEN logo, or any trade names, trademarks or service marks
-of ZEROAI Establishment, including "ZEROAI". This term does not limit the
-attribution to New API required above.
+of TOKEN. This term does not limit the attribution to New API required above.
